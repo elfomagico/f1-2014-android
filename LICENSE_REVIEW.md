@@ -20,7 +20,7 @@ This packet contains selected active app Java files, README/audit documentation,
 - Original app-layer code in `app/src/main/java/com/f1recomp/game/`: **GPL-2.0-or-later**, as stated in [LICENSE](LICENSE).
 - Commercial game content and generated/recompiled game code: **excluded and not covered**.
 - This repository is not a complete buildable source tree or playable release.
-- The APK contains a title-specific native library; redistribution remains blocked until the included native component and its rights are cleared.
+- The 1.0.1 review APK is not in the repository. Static inspection found no raw game dump or asset tree, but it embeds title-specific game-derived code in libmain.so. The app's GPL does not cover that code; see APK_REVIEW.md. Do not publish it as a public release until the rights scope is confirmed.
 
 ## Attribution
 
