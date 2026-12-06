@@ -13,11 +13,11 @@ This packet includes selected active Java files under `app/src/main/java/com/f1r
 
 ## Game files and installation
 
-No APK is included. If a rights-cleared ARM64 APK is supplied privately later, install that build on a compatible Android device. The reviewed launcher expects the user’s own lawful game dump at `/storage/emulated/0/Android/data/com.f1recomp.game/files/game/`, with `game/assets/default.xex` and the rest of the dump’s folder layout preserved. The launcher reads this fixed location; it does not provide a game-folder picker. This project does not provide, host, or accept game executables, dumps, assets, saves, or other game files.
+No APK is attached to GitHub. A local 1.0.1 review APK exists, but it is not cleared for distribution; see [APK_REVIEW.md](APK_REVIEW.md). The reviewed launcher expects the user’s own lawful game dump at `/storage/emulated/0/Android/data/com.f1recomp.game/files/game/`, with `game/assets/default.xex` and the rest of the dump’s folder layout preserved. The launcher reads this fixed location; it does not provide a game-folder picker. This project does not provide, host, or accept game executables, dumps, assets, saves, or other game files.
 
 ## Status
 
-Detected versions and the local log catalog are in [VERSIONS_AND_LOGS.md](VERSIONS_AND_LOGS.md). The 1.0.1 Android APK candidate is local-only and its archive/content review is in [APK_REVIEW.md](APK_REVIEW.md). The 1.0.1 Android APK candidate is local-only and its archive/content review is in [APK_REVIEW.md](APK_REVIEW.md). This packet makes no unverified playability or performance claims. No APK was rebuilt or tested for this update.
+Detected versions and the local log catalog are in [VERSIONS_AND_LOGS.md](VERSIONS_AND_LOGS.md). The 1.0.1 Android APK candidate is local-only and its archive/content review is in [APK_REVIEW.md](APK_REVIEW.md). This packet makes no unverified playability or performance claims. The APK build passed, but no Android device install or play test was performed.
 
 ## Startup support prompt
 
