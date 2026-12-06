@@ -54,11 +54,17 @@ Only file metadata is cataloged. Raw logs remain in their private original locat
 
 Total cataloged: **35 log file(s)**.
 
+## Release history
+
+| Version | Date | GitHub release | Notes |
+|---|---|---|---|
+| `v1.0.1-test.1` | 2026-12-06 | [Private prerelease](https://github.com/elfomagico/f1-2014-android/releases/tag/v1.0.1-test.1) | ARM64 debug APK and selected app-source ZIP attached. This is a private test release, not clearance for public redistribution. |
 
 ## Current app update
 
 - Review build: Android app version 1.0.1 (versionCode 2), ARM64 debug APK built on 2026-12-06.
 - Build passed; archive was statically inspected. No device install/play test.
-- APK remains in local release-review/ and is not included in the GitHub repository.
-- The APK includes title-specific recompiled game code in libmain.so; see APK_REVIEW.md. It is not approved as a public release.
-
+- APK asset: `F1-2014-Android-v1.0.1-debug.apk` (90,256,981 bytes; SHA-256 `03b88ce57619758ef6cb4c1c86272c1c1bd1910b6d558528a7dd34fef2d5d957`).
+- Selected app-source ZIP: `F1-2014-Android-Source-v1.0.1.zip` (SHA-256 `1fe3854a6ef028546b78d12a3ce1dd271abd7d48bdd141630313c49fb97494b5`). It is not a complete buildable source tree.
+- Both files are attached to the private GitHub prerelease; the APK is not committed to the Git tree.
+- The APK includes title-specific recompiled game code in `libmain.so`; see [APK_REVIEW.md](APK_REVIEW.md). Private testing does not establish rights or clear it for public redistribution.

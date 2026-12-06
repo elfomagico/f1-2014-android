@@ -1,6 +1,6 @@
-# F1 2014 — local review packet
+# F1 2014 — private review packet
 
-> **Private review packet with selected Android app source; not a playable or buildable release.** No game files, APKs, or complete build source are included.
+> **Private review packet with selected Android app source and a private test prerelease.** The repository does not include game files or complete build source.
 
 ## About
 
@@ -9,15 +9,17 @@
 - **Detected tool/base:** ReXGlue v0.12.0.672-dev.g880528c8; SDK 0.12.0; checkout 880528c898c3b2ba5feb6d8869a5f53112fd1f95
 - **Public reference:** [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk)
 
-This packet includes selected active Java files under `app/src/main/java/com/f1recomp/game/`: `F1GameActivity.java`, `LauncherActivity.java`, and `TouchControlsView.java`, plus the startup support patch. It does not include SDL Android source, build files/resources, native libraries, generated/recompiled game code, or game data, so it cannot build a working release by itself. The original source checkout had no recoverable Git history.
+This packet contains selected active Java files under `app/src/main/java/com/f1recomp/game/`: `F1GameActivity.java`, `LauncherActivity.java`, and `TouchControlsView.java`, plus the startup support patch. It does not include SDL Android source, build files/resources, native libraries, generated/recompiled game code, or game data, so it cannot build a working release by itself. The original source checkout had no recoverable Git history.
 
 ## Game files and installation
 
-No APK is attached to GitHub. A local 1.0.1 review APK exists, but it is not cleared for distribution; see [APK_REVIEW.md](APK_REVIEW.md). The reviewed launcher expects the user’s own lawful game dump at `/storage/emulated/0/Android/data/com.f1recomp.game/files/game/`, with `game/assets/default.xex` and the rest of the dump’s folder layout preserved. The launcher reads this fixed location; it does not provide a game-folder picker. This project does not provide, host, or accept game executables, dumps, assets, saves, or other game files.
+The [private v1.0.1-test.1 prerelease](https://github.com/elfomagico/f1-2014-android/releases/tag/v1.0.1-test.1) contains an ARM64 debug APK and a selected app-source ZIP. It is available only to people with access to this private repository. It does not include the original executable, dump, assets, audio, video, or other game data. Each tester must provide their own lawful game copy and prepare the dump locally.
+
+The reviewed launcher expects the user's own dump at `/storage/emulated/0/Android/data/com.f1recomp.game/files/game/`, with `game/assets/default.xex` and the rest of the dump's folder layout preserved. The launcher reads this fixed location; it does not provide a game-folder picker. This project does not provide, host, or accept game executables, dumps, assets, saves, or other game files. The APK contains title-specific recompiled code; the private test release does not clear it for public redistribution. See [APK_REVIEW.md](APK_REVIEW.md).
 
 ## Status
 
-Detected versions and the local log catalog are in [VERSIONS_AND_LOGS.md](VERSIONS_AND_LOGS.md). The 1.0.1 Android APK candidate is local-only and its archive/content review is in [APK_REVIEW.md](APK_REVIEW.md). This packet makes no unverified playability or performance claims. The APK build passed, but no Android device install or play test was performed.
+Detected versions and the local log catalog are in [VERSIONS_AND_LOGS.md](VERSIONS_AND_LOGS.md). The APK build passed and its archive was statically inspected. No Android device install or play test was performed. This packet makes no unverified playability or performance claims.
 
 ## Startup support prompt
 
